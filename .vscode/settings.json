@@ -1,0 +1,8 @@
+{
+    //"C_Cpp.default.compilerPath": "C:/Users/27848/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/gcc.exe",
+    "C_Cpp.default.configurationProvider": "cl.eide",
+    "idf.customExtraVars": {},
+    "idf.currentSetup": "D:\\esp\\v6.0.2\\esp-idf",
+    "C_Cpp.errorSquiggles": "disabled",
+    "C_Cpp.default.compilerPath": "cl.exe"
+}
