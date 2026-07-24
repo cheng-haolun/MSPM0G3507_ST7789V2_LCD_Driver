@@ -19,6 +19,7 @@ const ADC122 = ADC12.addInstance();
 const GPIO   = scripting.addModule("/ti/driverlib/GPIO", {}, false);
 const GPIO1  = GPIO.addInstance();
 const GPIO2  = GPIO.addInstance();
+const GPIO3  = GPIO.addInstance();
 const SPI    = scripting.addModule("/ti/driverlib/SPI", {}, false);
 const SPI1   = SPI.addInstance();
 const SYSCTL = scripting.addModule("/ti/driverlib/SYSCTL");
@@ -105,6 +106,12 @@ GPIO2.associatedPins[2].pin.$assign = "j21_expansion.3";
 GPIO2.associatedPins[3].$name       = "BLK";
 GPIO2.associatedPins[3].pin.$assign = "j19_expansion.8";
 
+GPIO3.$name                         = "GPIO_INPUT";
+GPIO3.port                          = "PORTB";
+GPIO3.associatedPins[0].$name       = "TEST";
+GPIO3.associatedPins[0].direction   = "INPUT";
+GPIO3.associatedPins[0].pin.$assign = "j19_expansion.4";
+
 SPI1.$name                      = "SPI_0";
 SPI1.spiClkSrc                  = "MFCLK";
 SPI1.frameFormat                = "MOTO3";
@@ -123,11 +130,12 @@ SPI1.peripheral.misoPin.$assign = "boosterpack.14";
 SYSCTL.clockTreeEn = true;
 
 TIMER1.$name                       = "TIMER_0";
-TIMER1.timerMode                   = "PERIODIC_UP";
 TIMER1.timerStartTimer             = true;
 TIMER1.event1ControllerInterruptEn = ["ZERO_EVENT"];
 TIMER1.event1PublisherChannel      = 1;
-TIMER1.timerPeriod                 = "4us";
+TIMER1.timerMode                   = "PERIODIC_UP";
+TIMER1.timerClkDiv                 = 8;
+TIMER1.timerPeriod                 = "10ms";
 
 UART1.$name                    = "UART_0";
 UART1.targetBaudRate           = 115200;

@@ -93,7 +93,7 @@ bool SYSCFG_DL_SYSCTL_SYSPLL_init(void);
 #define TIMER_0_INST                                                     (TIMA0)
 #define TIMER_0_INST_IRQHandler                                 TIMA0_IRQHandler
 #define TIMER_0_INST_INT_IRQN                                   (TIMA0_INT_IRQn)
-#define TIMER_0_INST_LOAD_VALUE                                           (159U)
+#define TIMER_0_INST_LOAD_VALUE                                         (49999U)
 #define TIMER_0_INST_PUB_0_CH                                                (1)
 
 
@@ -145,10 +145,64 @@ bool SYSCFG_DL_SYSCTL_SYSPLL_init(void);
 #define ADC12_0_ADCMEM_0                                      DL_ADC12_MEM_IDX_0
 #define ADC12_0_ADCMEM_0_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
 #define ADC12_0_ADCMEM_0_REF_VOLTAGE_V                                       3.3
+#define ADC12_0_ADCMEM_1                                      DL_ADC12_MEM_IDX_1
+#define ADC12_0_ADCMEM_1_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_0_ADCMEM_1_REF_VOLTAGE_V                                       3.3
+#define ADC12_0_ADCMEM_2                                      DL_ADC12_MEM_IDX_2
+#define ADC12_0_ADCMEM_2_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_0_ADCMEM_2_REF_VOLTAGE_V                                       3.3
+#define ADC12_0_ADCMEM_3                                      DL_ADC12_MEM_IDX_3
+#define ADC12_0_ADCMEM_3_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_0_ADCMEM_3_REF_VOLTAGE_V                                       3.3
 #define GPIO_ADC12_0_C0_PORT                                               GPIOA
 #define GPIO_ADC12_0_C0_PIN                                       DL_GPIO_PIN_27
 #define GPIO_ADC12_0_IOMUX_C0                                    (IOMUX_PINCM60)
 #define GPIO_ADC12_0_IOMUX_C0_FUNC                (IOMUX_PINCM60_PF_UNCONNECTED)
+#define GPIO_ADC12_0_C1_PORT                                               GPIOA
+#define GPIO_ADC12_0_C1_PIN                                       DL_GPIO_PIN_26
+#define GPIO_ADC12_0_IOMUX_C1                                    (IOMUX_PINCM59)
+#define GPIO_ADC12_0_IOMUX_C1_FUNC                (IOMUX_PINCM59_PF_UNCONNECTED)
+#define GPIO_ADC12_0_C2_PORT                                               GPIOA
+#define GPIO_ADC12_0_C2_PIN                                       DL_GPIO_PIN_25
+#define GPIO_ADC12_0_IOMUX_C2                                    (IOMUX_PINCM55)
+#define GPIO_ADC12_0_IOMUX_C2_FUNC                (IOMUX_PINCM55_PF_UNCONNECTED)
+#define GPIO_ADC12_0_C3_PORT                                               GPIOA
+#define GPIO_ADC12_0_C3_PIN                                       DL_GPIO_PIN_24
+#define GPIO_ADC12_0_IOMUX_C3                                    (IOMUX_PINCM54)
+#define GPIO_ADC12_0_IOMUX_C3_FUNC                (IOMUX_PINCM54_PF_UNCONNECTED)
+
+/* Defines for ADC12_1 */
+#define ADC12_1_INST                                                        ADC1
+#define ADC12_1_INST_IRQHandler                                  ADC1_IRQHandler
+#define ADC12_1_INST_INT_IRQN                                    (ADC1_INT_IRQn)
+#define ADC12_1_ADCMEM_0                                      DL_ADC12_MEM_IDX_0
+#define ADC12_1_ADCMEM_0_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_1_ADCMEM_0_REF_VOLTAGE_V                                       3.3
+#define ADC12_1_ADCMEM_1                                      DL_ADC12_MEM_IDX_1
+#define ADC12_1_ADCMEM_1_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_1_ADCMEM_1_REF_VOLTAGE_V                                       3.3
+#define ADC12_1_ADCMEM_2                                      DL_ADC12_MEM_IDX_2
+#define ADC12_1_ADCMEM_2_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_1_ADCMEM_2_REF_VOLTAGE_V                                       3.3
+#define ADC12_1_ADCMEM_3                                      DL_ADC12_MEM_IDX_3
+#define ADC12_1_ADCMEM_3_REF                     DL_ADC12_REFERENCE_VOLTAGE_VDDA
+#define ADC12_1_ADCMEM_3_REF_VOLTAGE_V                                       3.3
+#define GPIO_ADC12_1_C0_PORT                                               GPIOA
+#define GPIO_ADC12_1_C0_PIN                                       DL_GPIO_PIN_15
+#define GPIO_ADC12_1_IOMUX_C0                                    (IOMUX_PINCM37)
+#define GPIO_ADC12_1_IOMUX_C0_FUNC                (IOMUX_PINCM37_PF_UNCONNECTED)
+#define GPIO_ADC12_1_C1_PORT                                               GPIOA
+#define GPIO_ADC12_1_C1_PIN                                       DL_GPIO_PIN_16
+#define GPIO_ADC12_1_IOMUX_C1                                    (IOMUX_PINCM38)
+#define GPIO_ADC12_1_IOMUX_C1_FUNC                (IOMUX_PINCM38_PF_UNCONNECTED)
+#define GPIO_ADC12_1_C2_PORT                                               GPIOA
+#define GPIO_ADC12_1_C2_PIN                                       DL_GPIO_PIN_17
+#define GPIO_ADC12_1_IOMUX_C2                                    (IOMUX_PINCM39)
+#define GPIO_ADC12_1_IOMUX_C2_FUNC                (IOMUX_PINCM39_PF_UNCONNECTED)
+#define GPIO_ADC12_1_C3_PORT                                               GPIOA
+#define GPIO_ADC12_1_C3_PIN                                       DL_GPIO_PIN_18
+#define GPIO_ADC12_1_IOMUX_C3                                    (IOMUX_PINCM40)
+#define GPIO_ADC12_1_IOMUX_C3_FUNC                (IOMUX_PINCM40_PF_UNCONNECTED)
 
 
 
@@ -173,6 +227,12 @@ bool SYSCFG_DL_SYSCTL_SYSPLL_init(void);
 /* Defines for BLK: GPIOB.26 with pinCMx 57 on package pin 28 */
 #define LCD_PIN_BLK_PIN                                         (DL_GPIO_PIN_26)
 #define LCD_PIN_BLK_IOMUX                                        (IOMUX_PINCM57)
+/* Port definition for Pin Group GPIO_INPUT */
+#define GPIO_INPUT_PORT                                                  (GPIOB)
+
+/* Defines for TEST: GPIOB.21 with pinCMx 49 on package pin 20 */
+#define GPIO_INPUT_TEST_PIN                                     (DL_GPIO_PIN_21)
+#define GPIO_INPUT_TEST_IOMUX                                    (IOMUX_PINCM49)
 
 
 /* clang-format on */
@@ -187,6 +247,7 @@ void SYSCFG_DL_TIMER_0_init(void);
 void SYSCFG_DL_UART_0_init(void);
 void SYSCFG_DL_SPI_0_init(void);
 void SYSCFG_DL_ADC12_0_init(void);
+void SYSCFG_DL_ADC12_1_init(void);
 
 
 bool SYSCFG_DL_saveConfiguration(void);
